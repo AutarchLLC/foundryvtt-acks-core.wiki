@@ -28,3 +28,20 @@ Hirelings can be Henchmen, Specialists, or Mercenaries.
 1. From the Actor tab on the right side of the screen, drag the hireling actor from the actor list to your player character’s character sheet.
 1. If a window prompts you to assign the hireling to the actor, you should select Yes.
 1. A new line item will be added to the player character sheet, with a quantity, name, class, loyalty, morale, wage, level, XP, and XP to Next Level values
+
+## Paying Wages
+We've added the concept of "paying wages" as a convenience to make it easier to pay for your hirelings' monthly wages. It's a straightforward mechanism that deducts the total wages from your current money every time you click Pay Wages. The intent is to enable easily tracking and deducting the monthly wages for your hirelings.
+
+There are several aspects to paying wages, as viewed from the perspective of the "employer" who needs to pay monthly wages for their hirelings:
+
+* The total wages of all the character's hirelings is summed up and displayed at the top of the Hirelings tab.
+* The amount of money the character has is displayed at the top of the Hirelings tab.
+* A "quantity" field is displayed for each hirelings line. This is only a convenience to help you track the total cost if you have, for example, 10 guards and want a total monthly wage for all guards. This quantity is not related to how many in-game actors exist. It's purely for record-keeping.
+* Each time it's activated, the _Pay Wages_ button will deduct the total wages from your current funds (gold).
+
+To pay wages:
+1. In the Total Wages field above the list of hirelings, a value should display for the sum of all the wages for hirelings the character employs
+1. Make sure your character has enough money in their inventory, and click the “Pay Wages” button to the right of Available Money
+1. You should see the Available Money decrease by the amount of total wages
+
+If you have insufficient funds when you select _Pay Wages_, the system will display a pop up that says "Not Enough Money!"
