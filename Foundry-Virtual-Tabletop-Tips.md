@@ -1,4 +1,4 @@
-## Miscellaneous Tips for Foundry Users
+# Miscellaneous Tips for Foundry Users
 
 This is a list of tips that are not found on one of the other pages.
 
