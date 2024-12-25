@@ -7,7 +7,7 @@ This game system has essential rules mechanics and character sheets to make the 
 Below is a writeup for the release notes for the recent releases. You can also view the full list of releases on GitHub at this link: [https://github.com/AutarchLLC/foundryvtt-acks-core/releases](https://github.com/AutarchLLC/foundryvtt-acks-core/releases)
 
 # ACKS II VTT Release Notes – version 12.2.1
-Version 12.2.1 has been released effective 2023/12/23, including bugfixes and usability enhancements suggested by the community.
+Version 12.2.1 has been released effective 2024/12/23, including bugfixes and usability enhancements suggested by the community.
 
 This is a minor update and bugfix release - all notes from 12.2.0 are still valid.
 
