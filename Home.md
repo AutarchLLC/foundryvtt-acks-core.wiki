@@ -6,6 +6,12 @@ This game system has essential rules mechanics and character sheets to make the 
 
 Below is a writeup for the release notes for the recent releases. You can also view the full list of releases on GitHub at this link: [https://github.com/AutarchLLC/foundryvtt-acks-core/releases](https://github.com/AutarchLLC/foundryvtt-acks-core/releases)
 
+# ACKS II VTT Release Notes – version 12.2.2
+Version 12.2.2 has been released effective 2024/12/25. This is a minor bugfix release.
+
+The updates include:
+* Fix regression and re-enable the attribute-generation roll dialog for new characters/monsters.
+
 # ACKS II VTT Release Notes – version 12.2.1
 Version 12.2.1 has been released effective 2024/12/23, including bugfixes and usability enhancements suggested by the community.
 
