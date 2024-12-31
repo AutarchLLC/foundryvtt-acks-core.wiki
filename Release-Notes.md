@@ -1,11 +1,11 @@
-## Release Notes – Version 12.2.2
+## Release Notes – 12.2.2
 Version 12.2.2 has been released effective 2024/12/25. This is a minor bugfix release.
 
 The updates include:
 
 * Fix regression and re-enable the attribute-generation roll dialog for new characters/monsters.
 
-## Release Notes – Version 12.2.1
+## Release Notes – 12.2.1
 Version 12.2.1 has been released effective 2024/12/23, including bugfixes and usability enhancements suggested by the community.
 
 This is a minor update and bugfix release - all notes from 12.2.0 are still valid.
@@ -21,7 +21,7 @@ The updates include:
 * Fix several item weights across various compendium entries.
 * Added full integrated Polyglot support for the newly revised Language support recently added to the VTT (restored what used to work).
 
-## Release Notes – Previous Version 12.2.0
+## Release Notes – 12.2.0
 
 ### New Features in 12.2.0
 * ACKS II Character Sheet Updates
