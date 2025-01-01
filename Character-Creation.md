@@ -1,67 +1,17 @@
-## Overview
+## CREATING A CHARACTER
+You’ve taken the first step on your adventure, but you are still a 0th level human. Don’t despair, because you become 1st level when you create your first character, and progress from there! To create a character, follow the eleven steps below _(ACKS II Revised Rulebook (RR), page 13)_:
 
-In the Foundry Virtual Tabletop, a player character (and non-player characters) are called "Actors". This can be confusing because the Actor corresponds to your character sheet.
+1. Break out a new character sheet. You can use the one provided in this book, download and print one of the many fan-made character sheets, or reproduce an existing sheet by hand on a piece of paper. If all else fails, just scribble down notes on scratch paper!  
+FoundryVTT: [Create a new blank character.](https://github.com/AutarchLLC/foundryvtt-acks-core/wiki/Character-Sheet-%E2%80%90-Attributes-Tab#create-a-new-blank-character-in-foundry-vtt)
+2. Roll for your character’s **attributes**, as described below in **Character Attributes** _(RR page 14)_. Write the results after the names of the abilities and record the attribute bonus or penalty for each score. (Some campaigns might use optional rules that change how attributes are rolled. Your Judge will let you know if so.)
+3. Choose a **character class** which suits your character’s abilities from this chapter in the **Character Classes** section. All classes have key attributes (requiring a minimum score of 9), and some classes require that the character have minimum scores for other attributes. Write down the combat characteristics and class powers of your class. Note that,
+unlike some games, in _**ACKS**_ a character’s race is part of his class; you do not separately choose a race.
+4. Note on your character sheet that your character has zero (0) **experience points** (or **XP**); you might also want to note the number needed to advance to second level, as shown in the table for your class. Gaining experience points is explained in the **Adventures** and **Campaigns** chapters.
+5. Roll **hit points** (**hp**) using the designated die for your class. If you roll 4 or less, treat the result as a 4. Add your Constitution bonus or penalty to the roll and note the result as your hit points on your character sheet. (Some campaigns might use optional rules that change starting hp. Your Judge will let you know if so.)
+6. Find the appropriate **template** table for your character’s class, and roll 3d6 on the table to determine your character’s starting template. If you don’t like the template you rolled, you can choose a template from a lower roll, but not from a higher roll. Write down the name of the template you settle on.
+7. Write down your character’s starting **proficiencies** as listed for your template. All characters always begin with the Adventuring proficiency in addition to those listed. Apply any modifiers to your attributes, hit points, attack throws, or saving throws from proficiencies. Write down your character’s proficiency throws.
+8. If you have chosen to play a caster, write down your repertoire of starting **spells** from your template. If you aren’t playing a spellcaster, skip this step.
+9. Write your character’s **starting equipment** and gold pieces as listed for your template. Since you now know what armor your character is wearing, what your Dexterity modifier is, and what powers and proficiencies modify your defenses, you can calculate and note your **Armor Class** (**AC**) on the character sheet. Calculate your character’s **encumbrance** based on how much weight he is carrying and use that to determine his four **speeds** _(RR p. 18)_.
+10. Decide your character’s **homeland** and whether your character is male or female. (In the Auran Empire campaign setting, some classes are restricted to certain sexes.) Roll for your character’s **starting age** and write down your character’s starting **languages** based on your race. Record your character’s size (**man-sized**) and weight (usually 15 **stone**).
+11. Give your character a name, and create a brief summary of your character’s appearance, background, and personality based on his attributes, class, template, age, and other characteristics. Choose an appropriate **alignment** for your character. Your Judge will have information on the setting of your character’s world that can be helpful in naming your new character and developing his background. He can also advise you on how the characters are coming together to form an **adventuring party**.
 
-Note that FoundryVTT has a good tutorial on the general process of creating an actor, but it will not include any ACKS II system-specific customizations. See the FoundryVTT site at [https://foundryvtt.com/article/actors/](https://foundryvtt.com/article/actors/)
-
-Notes about Actors:
-* Actors in Foundry can be viewed, created, and managed in the Actors Directory sidebar.
-* Like the Scenes, Items, and Journal Entries directories, this directory can contain folders to organize your world's actors.
-* Only a Gamemaster or Assistant-level user can change or move folders.
-* Any players with at least _Limited_ permissions on an actor can see the actor and the folder(s) containing it in the Directory.
-
-## Creating a New Blank Character in Foundry VTT
-
-To create a new player character or non-player character, you will create a new Actor as follows:
-
-1. Login to Foundry VTT.
-1. Navigate to the **Actors sidebar** tab by clicking the Actors icon, and click **Create Actor**.
-1. This will display an initial dialog box that allows you to choose what kind of Actor you're creating.
-   1. Enter a **Name** for the actor. If you leave the name blank, it will be given the name "New Actor (number)" where the number increments each time you create an actor.
-   1. Choose the **Type** of actor to create, a Player Character / NPC, or a Monster.
-   1. _(Optional)_ Choose a **Folder** to store the new actor. This option **will not appear** if there are no folders yet (use Create Folder to make one).
-   1. Click the button **Create New Actor** to save the new actor, or select Close to cancel this action.
-1. FoundryVTT will add your actor to the directory sidebar.
-1. FoundryVTT will open the actor's character sheet for you to fill out.
-
-_Congratulations!_ You now have a new, empty character sheet ready to fill out. You can continue with the steps **below**.
-The other pages of this Wiki provide more detailed guidance for each individual tab.
-
-Once you are done editing your actor you can close the character sheet window. The changes are automatically saved.
-
-## Entering Your Character's Information
-
-### Provide Basic Details
-
-1. Enter or edit the information for Character Name, Alignment, Age, Fate Pts, Title, Class, Level, Experience, and Next Level.
-
-### Generate Attributes
-
-1. Open the newly created actor’s character sheet
-1. Click the “Generate Scores” button (a dice icon) on the upper left of character sheet, just below the character image icon.
-1. The Character Generator scree should pop up, with sections for attributes, computed values of sum/avg/standard deviation, and gold
-1. Click the dice icon next to Strength to roll 3d6 and assign this value to the input section to the right of Strength
-1. Click the same button next to each of the attributes
-1. You can manually enter different values for each of the attributes in the input sections
-1. Click the dice icon next to Gold to roll 3d6 x 10 for starting gold, and confirm the value is correct
-1. Click the “Save Changes” button, and confirm that the values for all attributes are now entered on the left side of the character sheet
-1. Confirm the values of the attribute bonuses, which are displayed in the circles in the upper right of each attribute value (for reference, 18 = bonus of 3, 16 – 17 = bonus of 2, 13 – 15 = bonus of 1, 9 – 12 = bonus of 0, 6 – 8 = bonus of -1, 4 – 5 = bonus of -2, 1 – 3 = bonus of -3)
-
-### Tweaks - Additional Settings
-These settings are more internal and modify how the game works. They are active at all times but not displayed directly on the character sheet.
-
-1. From the character sheet, click the “</> Tweaks” button on the top of the window.
-1. Make changes to each field in the Tweaks window, and click Save Changes at the bottom.
-1. When changing fields like Initiative Bonus, this is reflected on the character sheet by the value increasing or decreasing by the amount entered in the Tweaks window.
-1. Making similar changes to melee, missile, saving throws, and other rolls will include these new bonuses when rolls are made.
-1. Checkboxes - these are on/off settings to enable functionality.
-   1. **Spellcaster:** If the character is a spellcaster, indicate this by setting the Spellcaster checkbox to display the character sheet's Spells tab.  
-   If _spellcaster_ is not set, the spells tab will not be displayed (even though you may still add spells to the character).  
-   The default setting is **Off**.
-   1. **Hireling:** If the character is a hireling, indicate this by setting the Hireling checkbox. Different fields will be displayed for Wage, Morale, Loyalty, and Category.  
-   If hireling is not set, you will not be able to assign the character as a hireling of someone else.  
-   The default setting is **Off**.
-   1. **Calculate Movement**: This setting controls whether the game system will auto-calculate your character's movement (speed) based on encumbrance (weight carried), or allow you to manually enter values.  
-   If the setting is On, the movement fields are not editable and are dynamically calculated based on the character's current inventory.  
-   If the setting is Off, the movement fields will allow manual entry of custom movement rates.  
-   The default setting is **On**.
