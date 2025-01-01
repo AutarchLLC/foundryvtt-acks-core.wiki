@@ -13,8 +13,10 @@ Hirelings can be Henchmen, Specialists, or Mercenaries.
 1. Enter a Name, select Type = “Character”, and optionally choose a folder to put the new actor into
 1. Click the “Create New Actor” button, and confirm that the character sheet for this actor appears
 1. You can fill out the rest of the character sheet now - by following the steps to generate this character’s attributes, saving throws, and other stats - or you can do it later.
-1. Click the “Prototype Token” button on the menu bar for this newly created hireling’s character sheet, and check the box for “Hireling” (additionally, for actual play the value for Experience Share should be set at 50% for Henchmen)
-1. Click save changes to close the Prototype dialog and return to the character sheet
+1. On your player character’s sheet, click the “Prototype Token” button, and ensure that the “Link Actor Data” checkbox is checked.
+1. Click “Update Token” on the bottom of the prototype token sheet to be taken back to your player character’s character sheet.
+1. Open the Tweaks window, and check the box for “Hireling” (additionally, for actual play the value for Experience Share should be set at 50% for Henchmen). See [Character Creation - Tweaks](https://github.com/AutarchLLC/foundryvtt-acks-core/wiki/Character-Creation#tweaks---additional-settings)
+1. Click "Save Changes" to close the Tweaks dialog and return to the character sheet
 1. Enter a number for Wage for this hireling
 1. Select Henchman, Specialist, or Mercenary for the Category value on the character sheet, as appropriate.
 1. Close the hireling's character sheet.
