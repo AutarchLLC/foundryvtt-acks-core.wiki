@@ -11,13 +11,13 @@ Version 12.2.3 was released on 2024/12/31.
 
 For more information on the changes, [see the Release Notes page](https://github.com/AutarchLLC/foundryvtt-acks-core/wiki/Release-Notes#release-notes--1223).
 
-## Backup Before Updating!
+# The Most Important Step - Backup Before Updating!
 
 Back up every ACKS game world before upgrading to the latest ACKS II game system. The update may change character sheets and items, so please make a backup before upgrading.
 
 You will find backup instructions below. See section “Overview of Backup Process”.
 
-# Overview of Backup Process
+## Overview of Backup Process
 
 Back up your game world before updating the ACKS game system.
 1. Shut down your game world
