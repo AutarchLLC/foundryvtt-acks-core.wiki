@@ -6,10 +6,10 @@ This game system has essential rules mechanics and character sheets to make the 
 
 Below is a writeup for the release notes for the recent releases. You can also view the full list of releases on GitHub at this link: [https://github.com/AutarchLLC/foundryvtt-acks-core/releases](https://github.com/AutarchLLC/foundryvtt-acks-core/releases)
 
-# Release Notes – Latest Version
-Version 12.2.3 has been released effective 2024/12/31. This is a minor feature and bugfix release.
+# Latest Release
+Version 12.2.3 was released on 2024/12/31.
 
-The updates include:
+For more information on the changes, [see the Release Notes page](https://github.com/AutarchLLC/foundryvtt-acks-core/wiki/Release-Notes#release-notes--1223).
 
 ## Backup Before Updating!
 
