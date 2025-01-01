@@ -10,10 +10,9 @@ Notes about Actors:
 * Only a Gamemaster or Assistant-level user can change or move folders.
 * Any players with at least _Limited_ permissions on an actor can see the actor and the folder(s) containing it in the Directory.
 
-## Creating a New Character in Foundry VTT
+## Creating a New Blank Character in Foundry VTT
 
 To create a new player character or non-player character, you will create a new Actor as follows:
-
 
 1. Login to Foundry VTT.
 1. Navigate to the **Actors sidebar** tab by clicking the Actors icon, and click **Create Actor**.
@@ -30,16 +29,13 @@ The other pages of this Wiki provide more detailed guidance for each individual 
 
 Once you are done editing your actor you can close the character sheet window. The changes are automatically saved.
 
-## Filling out Character Sheet Information
+## Entering Your Character's Information
 
-### Basic Character Information
+### Provide Basic Details
 
 1. Enter or edit the information for Character Name, Alignment, Age, Fate Pts, Title, Class, Level, Experience, and Next Level.
 
 ### Generate Attributes
-Note that this information may be out of date.
-
-At this time, you can manually assign the values of each attribute manually on the character sheet, and ensure that the bonuses change to the expected values.
 
 1. Open the newly created actor’s character sheet
 1. Click the “Generate Scores” button (a dice icon) on the upper left of character sheet, just below the character image icon.
@@ -51,3 +47,21 @@ At this time, you can manually assign the values of each attribute manually on t
 1. Click the “Save Changes” button, and confirm that the values for all attributes are now entered on the left side of the character sheet
 1. Confirm the values of the attribute bonuses, which are displayed in the circles in the upper right of each attribute value (for reference, 18 = bonus of 3, 16 – 17 = bonus of 2, 13 – 15 = bonus of 1, 9 – 12 = bonus of 0, 6 – 8 = bonus of -1, 4 – 5 = bonus of -2, 1 – 3 = bonus of -3)
 
+### Tweaks - Additional Settings
+These settings are more internal and modify how the game works. They are active at all times but not displayed directly on the character sheet.
+
+1. From the character sheet, click the “</> Tweaks” button on the top of the window.
+1. Make changes to each field in the Tweaks window, and click Save Changes at the bottom.
+1. When changing fields like Initiative Bonus, this is reflected on the character sheet by the value increasing or decreasing by the amount entered in the Tweaks window.
+1. Making similar changes to melee, missile, saving throws, and other rolls will include these new bonuses when rolls are made.
+1. Checkboxes - these are on/off settings to enable functionality.
+   1. **Spellcaster:** If the character is a spellcaster, indicate this by setting the Spellcaster checkbox to display the character sheet's Spells tab.  
+   If _spellcaster_ is not set, the spells tab will not be displayed (even though you may still add spells to the character).  
+   The default setting is **Off**.
+   1. **Hireling:** If the character is a hireling, indicate this by setting the Hireling checkbox. Different fields will be displayed for Wage, Morale, Loyalty, and Category.  
+   If hireling is not set, you will not be able to assign the character as a hireling of someone else.  
+   The default setting is **Off**.
+      1. Enter data into these fields. You can make test rolls for Morale and Loyalty to ensure that the correct results appear in the chat window for these rolls, taking into account the values of Morale and Loyalty.
+   1. **Calculate Movement**: This setting controls whether the game system will auto-calculate your character's movement (speed) based on encumbrance (weight carried). Turn this setting Off to be able to manually enter custom movement rates.  
+   The movement rates are dynamically calculated as the character's inventory changes.  
+   The default setting is **On**. This enables calculation.
