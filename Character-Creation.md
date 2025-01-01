@@ -8,21 +8,22 @@ You’ve taken the first step on your adventure, but you are still a 0th level h
 2. Roll for your character’s **attributes**, as described below in **Character Attributes** _(RR page 14)_. Write the results after the names of the abilities and record the attribute bonus or penalty for each score. (Some campaigns might use optional rules that change how attributes are rolled. Your Judge will let you know if so.)  
 > See _[Generate Attributes](https://github.com/AutarchLLC/foundryvtt-acks-core/wiki/Character-Sheet-%E2%80%90-Attributes-Tab#generate-attributes)_  
 3. Choose a **character class** which suits your character’s abilities from this chapter in the **Character Classes** section. All classes have key attributes (requiring a minimum score of 9), and some classes require that the character have minimum scores for other attributes. Write down the combat characteristics and class powers of your class. Note that, unlike some games, in _**ACKS**_ a character’s race is part of his class; you do not separately choose a race.  
-> See _TODO - add link to Class Powers once documentation is updated._
+> The ACKS II VTT contains outdated class powers from ACKS I. This is a known issue and the new proficiencies will be added. For now, refer to the ACKS II Revised Rulebook for this information and manually enter them.
 4. Note on your character sheet that your character has zero (0) **experience points** (or **XP**); you might also want to note the number needed to advance to second level, as shown in the table for your class. Gaining experience points is explained in the **Adventures** and **Campaigns** chapters.  
 > See _[Provide Basic Details](https://github.com/AutarchLLC/foundryvtt-acks-core/wiki/Character-Sheet-%E2%80%90-Attributes-Tab#provide-basic-details)_
 5. Roll **hit points** (**hp**) using the designated die for your class. If you roll 4 or less, treat the result as a 4. Add your Constitution bonus or penalty to the roll and note the result as your hit points on your character sheet. (Some campaigns might use optional rules that change starting hp. Your Judge will let you know if so.)  
-> See _TODO_
+> See _[the Hit Die (HD) field](https://github.com/AutarchLLC/foundryvtt-acks-core/wiki/Character-Sheet-%E2%80%90-Attributes-Tab#provide-basic-details)_
 6. Find the appropriate **template** table for your character’s class, and roll 3d6 on the table to determine your character’s starting template. If you don’t like the template you rolled, you can choose a template from a lower roll, but not from a higher roll. Write down the name of the template you settle on.  
-> See _TODO_
+> The ACKS II VTT does not include character class templates yet. Instead, refer to the ACKS II Revised Rulebook for this information.
 7. Write down your character’s starting **proficiencies** as listed for your template. All characters always begin with the Adventuring proficiency in addition to those listed. Apply any modifiers to your attributes, hit points, attack throws, or saving throws from proficiencies. Write down your character’s proficiency throws.  
-> See _TODO_
+> The ACKS II VTT contains outdated proficiencies from ACKS I. This is a known issue and the new proficiencies will be added. For now, refer to the ACKS II Revised Rulebook for this information and manually enter them.
 8. If you have chosen to play a caster, write down your repertoire of starting **spells** from your template. If you aren’t playing a spellcaster, skip this step.  
 > See _TODO_
 9. Write your character’s **starting equipment** and gold pieces as listed for your template. Since you now know what armor your character is wearing, what your Dexterity modifier is, and what powers and proficiencies modify your defenses, you can calculate and note your **Armor Class** (**AC**) on the character sheet. Calculate your character’s **encumbrance** based on how much weight he is carrying and use that to determine his four **speeds** _(RR p. 18)_.  
 > The ACKS II game system automatically calculates the total encumbrance, and by default uses encumbrance to auto-calculate the character's speeds. You may override that setting using the Tweaks window.  
 > See _[Adding Equipment](https://github.com/AutarchLLC/foundryvtt-acks-core/wiki/Character-Sheet-%E2%80%90-Inventory-Tab#adding-equipment-to-a-character)_  
 > See _[Tweaks Checkbox: Calculate Movement](https://github.com/AutarchLLC/foundryvtt-acks-core/wiki/Character-Sheet-%E2%80%90-Attributes-Tab#tweaks---additional-settings)_
+> See _[Adding Money](https://github.com/AutarchLLC/foundryvtt-acks-core/wiki/Character-Sheet-%E2%80%90-Inventory-Tab#adding-money-to-a-character)_
 10. Decide your character’s **homeland** and whether your character is male or female. (In the Auran Empire campaign setting, some classes are restricted to certain sexes.) Roll for your character’s **starting age** and write down your character’s starting **languages** based on your race. Record your character’s size (**man-sized**) and weight (usually 15 **stone**).  
 > See _[Edit Notes and Description](https://github.com/AutarchLLC/foundryvtt-acks-core/wiki/Character-Sheet-%E2%80%90-Notes-Tab)_  
 > See _[Languages](https://github.com/AutarchLLC/foundryvtt-acks-core/wiki/Character-Sheet-%E2%80%90-Notes-Tab#language-support)_
