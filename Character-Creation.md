@@ -21,7 +21,7 @@ You’ve taken the first step on your adventure, but you are still a 0th level h
 > See _TODO_
 9. Write your character’s **starting equipment** and gold pieces as listed for your template. Since you now know what armor your character is wearing, what your Dexterity modifier is, and what powers and proficiencies modify your defenses, you can calculate and note your **Armor Class** (**AC**) on the character sheet. Calculate your character’s **encumbrance** based on how much weight he is carrying and use that to determine his four **speeds** _(RR p. 18)_.  
 > The ACKS II game system automatically calculates the total encumbrance, and by default uses encumbrance to auto-calculate the character's speeds. You may override that setting using the Tweaks window.  
-> The ACKS II VTT still contains the ACKS I weapons and armor. For now, refer to the ACKS II Revised Rulebook for this information and manually enter them. You can copy one of the existing items and modify it.
+> The ACKS II VTT still contains the ACKS I weapons and armor. For now, refer to the ACKS II Revised Rulebook for this information and manually enter them. You can copy one of the existing items and modify it.  
 > See _[Adding Equipment](https://github.com/AutarchLLC/foundryvtt-acks-core/wiki/Character-Sheet-%E2%80%90-Inventory-Tab#adding-equipment-to-a-character)_  
 > See _[Tweaks Checkbox: Calculate Movement](https://github.com/AutarchLLC/foundryvtt-acks-core/wiki/Character-Sheet-%E2%80%90-Attributes-Tab#tweaks---additional-settings)_  
 > See _[Adding Money](https://github.com/AutarchLLC/foundryvtt-acks-core/wiki/Character-Sheet-%E2%80%90-Inventory-Tab#adding-money-to-a-character)_
