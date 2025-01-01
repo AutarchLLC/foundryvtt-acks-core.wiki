@@ -61,7 +61,7 @@ These settings are more internal and modify how the game works. They are active 
    1. **Hireling:** If the character is a hireling, indicate this by setting the Hireling checkbox. Different fields will be displayed for Wage, Morale, Loyalty, and Category.  
    If hireling is not set, you will not be able to assign the character as a hireling of someone else.  
    The default setting is **Off**.
-   1. **Calculate Movement**: This setting controls whether the game system will auto-calculate your character's movement (speed) based on encumbrance (weight carried). Turn this setting Off to be able to manually enter custom movement rates.  
+   1. **Calculate Movement**: This setting controls whether the game system will auto-calculate your character's movement (speed) based on encumbrance (weight carried), or allow you to manually enter values.  
    If the setting is On, the movement fields are not editable and are dynamically calculated based on the character's current inventory.  
    If the setting is Off, the movement fields will allow manual entry of custom movement rates.  
    The default setting is **On**.
