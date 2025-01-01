@@ -4,20 +4,20 @@ Welcome to the ACKS II core game system module for Foundry VTT! This game system
 
 This game system has essential rules mechanics and character sheets to make the judge's job easier for running ACKS games on the Foundry VTT. Also included is a world map of the Auran Empire (the default setting of ACKS). A number of compendiums with Monsters, Items, Spells, Proficiencies, Abilities and more are available either as part of the core game system module or as separate modules.
 
-# Latest Release
+## Latest Release
 Version 12.2.3 was released on 2024/12/31.
 
 For more information on the changes, [see the Release Notes page](https://github.com/AutarchLLC/foundryvtt-acks-core/wiki/Release-Notes#release-notes--1223).
 
 You can also view the full list of releases on GitHub at this link: [https://github.com/AutarchLLC/foundryvtt-acks-core/releases](https://github.com/AutarchLLC/foundryvtt-acks-core/releases)
 
-# The Most Important Step - Backup Before Updating!
+## The Most Important Step - Backup Before Updating!
 
 Back up every ACKS game world before upgrading to the latest ACKS II game system. The update may change character sheets and items, so please make a backup before upgrading.
 
 You will find backup instructions below. See section “Overview of Backup Process”.
 
-## Overview of Backup Process
+### Overview of Backup Process
 
 Back up your game world before updating the ACKS game system.
 1. Shut down your game world
@@ -28,7 +28,7 @@ Back up your game world before updating the ACKS game system.
 6. Check that everything looks good
 7. Manually update each character as per instructions.
 
-## How to Perform a Backup
+### How to Perform a Backup
 This section describes how to back up your existing game world. The instructions vary depending on whether you are running your own self-hosted copy of Foundry, or using a hosting provider like The Forge that has their own management interface.
 
 **Self-Hosting Foundry VTT:** If you're running a standard installation of Foundry, either locally or hosted in the cloud, visit the Foundry VTT's documentation for "Backups and Snapshots", specifically the section for Creating a Package Backup at [https://foundryvtt.com/article/backups/](https://foundryvtt.com/article/backups/). 
