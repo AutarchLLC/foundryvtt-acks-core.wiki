@@ -31,6 +31,7 @@ Once you are done editing your actor you can close the character sheet window. T
    * Level,
    * Experience - probably set to zero (0) for new characters, and
    * Next Level - the number of XP needed to advance to second level, as shown in the table for your class.
+   * HD - the default Hit Die is set to 1D8. Update this value to the correct hit die for your class.
 
 ### Generate Attributes
 
