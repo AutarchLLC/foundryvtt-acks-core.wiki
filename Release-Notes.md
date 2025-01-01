@@ -1,3 +1,16 @@
+## Release Notes – 12.2.3
+Version 12.2.3 has been released effective 2024/12/31. This is a minor feature and bugfix release. The updates include:
+
+* Improvements
+   * Added Adventuring Equipment compendium from ACKS II
+   * Added Clothing compendium pack from ACKS II
+   * Minor UI updates
+* Bugfixes
+   * Fix drag & drop between actors
+   * Change background of sheets tab to a solid color to fix obscure issue
+   * Increased width of monster sheet
+   * Better default values for some character data
+
 ## Release Notes – 12.2.2
 Version 12.2.2 has been released effective 2024/12/25. This is a minor bugfix release.
 
