@@ -21,7 +21,16 @@ Once you are done editing your actor you can close the character sheet window. T
 
 ### Provide Basic Details
 
-1. Enter or edit the information for Character Name, Alignment, Age, Fate Pts, Title, Class, Level, Experience, and Next Level.
+1. Enter or edit the information for:
+   * Character Name,
+   * Alignment,
+   * Age,
+   * Fate Pts,
+   * Title,
+   * Class,
+   * Level,
+   * Experience - probably set to zero (0) for new characters, and
+   * Next Level - the number of XP needed to advance to second level, as shown in the table for your class.
 
 ### Generate Attributes
 
