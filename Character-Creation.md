@@ -1,4 +1,6 @@
-## CREATING A CHARACTER
+Let's follow along with the ACKS II Revised Rulebook's character creation process at the beginning of Chapter 1. Characters. Instructions for Foundry VTT users are included in the sequence below.
+
+ ## CREATING A CHARACTER
 You’ve taken the first step on your adventure, but you are still a 0th level human. Don’t despair, because you become 1st level when you create your first character, and progress from there! To create a character, follow the eleven steps below _(ACKS II Revised Rulebook (RR), page 13)_:
 
 1. Break out a new character sheet. You can use the one provided in this book, download and print one of the many fan-made character sheets, or reproduce an existing sheet by hand on a piece of paper. If all else fails, just scribble down notes on scratch paper!  
