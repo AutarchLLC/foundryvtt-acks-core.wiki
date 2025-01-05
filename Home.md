@@ -47,6 +47,7 @@ The ACKS II VTT still contains some material left over from the original ACKS I 
 | Monsters | X |   | Planned |
 | Monster Proficiencies | X |   | Planned  |
 | Treasure | X |   | Planned  |
+| Initiative System |  | Complete |  |
 | In-game / Active Effects |  | * | Complex issue  |
 
 
