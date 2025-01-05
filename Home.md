@@ -43,9 +43,9 @@ The ACKS II VTT still contains some material left over from the original ACKS I 
 | Equipment - Weapons | X |   | Work in progress |
 | Spells - Arcane Spells | X |   | Work in progress |
 | Spells - Divine Spells | X |   | Work in progress |
-| Monsters | X |   |  Planned |
+| Monsters | X |   | Planned |
 | Monster Proficiencies | X |   | Planned  |
-| Treasure | X |   | Planned.  |
+| Treasure | X |   | Planned  |
 
 
 ## The Backup Process
