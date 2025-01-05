@@ -36,13 +36,12 @@ The ACKS II VTT still contains some material left over from the original ACKS I 
 | --- | :---: | :---: | --- |
 | Class Powers & Traits |   | Complete * | Draft; not released yet |
 | Proficiencies | X |   | Work in progress |
+| Spells | X |   | Work in progress |
 | Languages |   | Complete |   |
 | Equipment - Armor | X |   | Work in progress |
-| Equipment - Clothing |   | Complete |   |
-| Equipment - Adventuring Equipment |   | Complete |   |
 | Equipment - Weapons | X |   | Work in progress |
-| Spells - Arcane Spells | X |   | Work in progress |
-| Spells - Divine Spells | X |   | Work in progress |
+| Equipment - Adventuring Equipment |   | Complete |   |
+| Equipment - Clothing |   | Complete |   |
 | Monsters | X |   | Planned |
 | Monster Proficiencies | X |   | Planned  |
 | Treasure | X |   | Planned  |
