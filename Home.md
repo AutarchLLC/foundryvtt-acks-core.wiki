@@ -34,7 +34,7 @@ The ACKS II VTT still contains some material left over from the original ACKS I 
 
 | Currently Available Content | ACKS I | ACKS II | Notes |
 | --- | :---: | :---: | --- |
-| Class Powers & Traits |   | Complete* | First draft |
+| Class Powers & Traits |   | Complete * | Draft; not released yet |
 | Proficiencies | X |   | Work in progress |
 | Languages |   | Complete |   |
 | Equipment - Armor | X |   | Work in progress |
