@@ -7,7 +7,7 @@ This game system has essential rules mechanics and character sheets to make the 
 ## Latest Release: 12.2.3
 
 <details>
-<summary> View More Information </summary>
+<summary> More information on the release </summary>
 
 ### Release Links
 
