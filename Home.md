@@ -23,7 +23,7 @@ Back up every ACKS game world before upgrading to the latest ACKS II game system
 
 ## ACKS II Content Status
 
-The following table shows the development status of the ACKS II content contained in the VTT.
+The ACKS II VTT still contains some material left over from the original ACKS I game system. This material is being replaced over time. The following table shows the content development status.
 
 **Definitions**
 * **Complete:** This update includes the complete ACKS II content in a text-only form. In-game effects and Active Effects are not implemented.
@@ -33,7 +33,7 @@ The following table shows the development status of the ACKS II content containe
 **Table 1: ACKS II Development Status**
 
 | Currently Available Content | ACKS I | ACKS II | Notes |
-| --- | --- | --- | --- |
+| --- | :---: | :---: | --- |
 | Class Powers & Traits |   | Complete* | First draft |
 | Proficiencies | X |   | Work in progress |
 | Languages |   | Complete |   |
