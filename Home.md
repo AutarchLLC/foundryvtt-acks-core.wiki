@@ -5,19 +5,50 @@ Welcome to the ACKS II core game system module for Foundry VTT! This game system
 This game system has essential rules mechanics and character sheets to make the judge's job easier for running ACKS games on the Foundry VTT. Also included is a world map of the Auran Empire (the default setting of ACKS). A number of compendiums with Monsters, Items, Spells, Proficiencies, Abilities and more are available either as part of the core game system module or as separate modules.
 
 ## Latest Release
-Version 12.2.3 was released on 2024/12/31.
 
-For more information on the changes, [see the Release Notes page](https://github.com/AutarchLLC/foundryvtt-acks-core/wiki/Release-Notes#release-notes--1223).
+<details>
+<summary> More Information on Release 12.2.3 </summary>
+
+### Release Links
+
+Version 12.2.3 was released on 2024/12/31. For more information on the changes, [see the Release Notes page](https://github.com/AutarchLLC/foundryvtt-acks-core/wiki/Release-Notes#release-notes--1223).
 
 You can also view the full list of releases on GitHub at this link: [https://github.com/AutarchLLC/foundryvtt-acks-core/releases](https://github.com/AutarchLLC/foundryvtt-acks-core/releases)
 
+</details>
+
 ## The Most Important Step - Backup Before Updating!
 
-Back up every ACKS game world before upgrading to the latest ACKS II game system. The update may change character sheets and items, so please make a backup before upgrading.
+Back up every ACKS game world before upgrading to the latest ACKS II game system. The update may change character sheets and items, so please make a backup before upgrading. See section “The Backup Process”.
 
-You will find backup instructions below. See section “Overview of Backup Process”.
+## ACKS II Content Status
 
-### Overview of Backup Process
+The following table shows the development status of the ACKS II content contained in the VTT.
+
+**Definitions**
+* **Complete:** This update includes the complete ACKS II content in a text-only form. In-game effects and Active Effects are not implemented.
+* **Work in progress:**  Development is actively underway to port the content from the ACKS II rules.
+* **Planned:**  Development has not been started and no release date is set.
+
+**Table 1: ACKS II Development Status**
+
+| Currently Available Content | ACKS I | ACKS II | Notes |
+| --- | --- | --- | --- |
+| Class Powers & Traits |   | Complete* | First draft |
+| Proficiencies | X |   | Work in progress |
+| Languages |   | Complete |   |
+| Equipment - Armor | X |   | Work in progress |
+| Equipment - Clothing |   | Complete |   |
+| Equipment - Adventuring Equipment |   | Complete |   |
+| Equipment - Weapons | X |   | Work in progress |
+| Spells - Arcane Spells | X |   | Work in progress |
+| Spells - Divine Spells | X |   | Work in progress |
+| Monsters | X |   |  Planned |
+| Monster Proficiencies | X |   | Planned  |
+| Treasure | X |   | Planned.  |
+
+
+## The Backup Process
 
 Back up your game world before updating the ACKS game system.
 1. Shut down your game world
