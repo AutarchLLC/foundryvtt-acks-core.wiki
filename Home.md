@@ -4,10 +4,10 @@ Welcome to the ACKS II core game system module for Foundry VTT! This game system
 
 This game system has essential rules mechanics and character sheets to make the judge's job easier for running ACKS games on the Foundry VTT. Also included is a world map of the Auran Empire (the default setting of ACKS). A number of compendiums with Monsters, Items, Spells, Proficiencies, Abilities and more are available either as part of the core game system module or as separate modules.
 
-## Latest Release
+## Latest Release: 12.2.3
 
 <details>
-<summary> More Information on Release 12.2.3 </summary>
+<summary> View More Information </summary>
 
 ### Release Links
 
@@ -19,7 +19,7 @@ You can also view the full list of releases on GitHub at this link: [https://git
 
 ## The Most Important Step - Backup Before Updating!
 
-Back up every ACKS game world before upgrading to the latest ACKS II game system. The update may change character sheets and items, so please make a backup before upgrading. See section “The Backup Process”.
+Back up every ACKS game world before upgrading to the latest ACKS II game system. The update may change character sheets and items, so please make a backup before upgrading. [See section The Backup Process](https://github.com/AutarchLLC/foundryvtt-acks-core/wiki#the-backup-process).
 
 ## ACKS II Content Status
 
