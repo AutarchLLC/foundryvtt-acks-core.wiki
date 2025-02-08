@@ -1,3 +1,19 @@
+# Setting up for Development
+This needs work:
+1. Create your node package (or do this in your module's directory)
+1. Install the Foundry VTT tool as superuser:  
+   sudo npm install -g @foundryvtt/foundryvtt-cli
+1. Review the built-in help from the tool:  
+   fvtt package --help
+
+## Useful Links
+
+The Foundry CLI: Refer to the README.md at the following link:
+https://github.com/foundryvtt/foundryvtt-cli
+
+## Useful tool when working on node packages - you may need this? Not sure.
+npm install underscore --save
+
 # Character Class Data Updates
 
 ## Class Powers
