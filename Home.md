@@ -8,7 +8,8 @@ This game system has essential rules mechanics and character sheets to make the 
 
 ### ACKS II Core Game System package
 
-You may find the ACKS II Game System package releases on GitHub at this link: [https://github.com/AutarchLLC/foundryvtt-acks-core/releases](https://github.com/AutarchLLC/foundryvtt-acks-core/releases)
+You may find the ACKS II Game System package releases on GitHub at this link:  
+[https://github.com/AutarchLLC/foundryvtt-acks-core/releases](https://github.com/AutarchLLC/foundryvtt-acks-core/releases)
 
 ## The Most Important Step - Backup Before Updating!
 
